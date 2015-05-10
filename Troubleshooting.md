@@ -1,5 +1,8 @@
 #Troubleshooting
 
+##Could not find mphstart
+Put the `mli/` Comsol live link folder on the Matlab path.
+
 ##Connection timed out: no further information
 Open ports in the windows firewall.
 
